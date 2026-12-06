@@ -16,12 +16,9 @@ func _on_body_entered(body: Node2D) -> void:
 	
 	# Pauses the game when reached the goal in the final level
 	if body is PlayerController:
-<<<<<<< HEAD
-=======
 		get_tree().paused = true
 		stopwatch.stop()
 		
->>>>>>> 7ad67f002c6f6a8fa5d9a42489188925ee97d169
 		GameManager.result_screen.visible = true
 		GameManager.hud.visible = false
 		
