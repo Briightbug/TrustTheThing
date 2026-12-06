@@ -24,6 +24,8 @@ func _ready() -> void:
 	fake_quit_label.visible = false
 	real_quit_button.visible = false
 	real_retry_button.visible = false
+	
+	process_mode = Node.PROCESS_MODE_WHEN_PAUSED
 
 func _process(_delta: float) -> void:
 	final_time_time.text = str(stopwatch.stop())

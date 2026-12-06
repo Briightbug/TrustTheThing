@@ -11,6 +11,8 @@ class_name MainMenu
 func _ready() -> void:
 	main_buttons.visible = true
 	options_panel.visible = false
+	
+	get_tree().paused = false
 
 func _on_start_button_pressed() -> void:
 	SceneLoader.load_scene(initial_scene)

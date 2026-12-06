@@ -1,7 +1,5 @@
 extends Node
 
-signal area_stopped
-
 var starting_level = 3
 var current_level = 1
 var level_path = "res://Assets/Scenes/Levels/"
@@ -16,9 +14,6 @@ var player : PlayerController
 var hud : HUD
 var main_menu : MainMenu
 var result_screen : Control
-
-func _ready() -> void:
-	pass
 
 func start_game():
 	current_level = starting_level
@@ -65,7 +60,7 @@ func end_game():
 	result_screen = get_tree().get_first_node_in_group("result_screen")
 	var end_level_path = level_path + "level_" + str(end_level) + ".tscn"
 	if end_level_path == full_path:
-		area_stopped.emit()
+		pass
 
 func add_keys():
 	keys += 1

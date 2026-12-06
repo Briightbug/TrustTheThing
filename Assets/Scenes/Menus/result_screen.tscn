@@ -43,6 +43,7 @@ grow_horizontal = 2
 grow_vertical = 2
 
 [node name="FakeQuitLabel" type="Label" parent="." unique_id=629143828]
+visible = false
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
@@ -144,9 +145,11 @@ layout_mode = 2
 
 [node name="RetryButton" type="Button" parent="MarginContainer/Results/RealButtons" unique_id=101200403]
 layout_mode = 2
+text = "???"
 
 [node name="QuitButton" type="Button" parent="MarginContainer/Results/RealButtons" unique_id=156709421]
 layout_mode = 2
+text = "???"
 
 [connection signal="pressed" from="MarginContainer/Results/FakeButtons/FakeRetryButton" to="." method="_on_fake_retry_button_pressed"]
 [connection signal="pressed" from="MarginContainer/Results/FakeButtons/FakeQuitButton" to="." method="_on_fake_quit_button_pressed"]

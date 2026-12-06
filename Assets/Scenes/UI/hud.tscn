@@ -30,7 +30,7 @@ script = ExtResource("1_w5d3o")
 keys_label = NodePath("MarginContainer/VBoxContainer/HBoxContainer/KeysLabel")
 door_label = NodePath("MarginContainer/VBoxContainer/HBoxContainer/DoorLabel")
 deaths_label = NodePath("MarginContainer/VBoxContainer/HBoxContainer/DeathsLabel")
-stopwatch_label = NodePath("MarginContainer/TimerLabel")
+stopwatch_label = NodePath("MarginContainer/HBoxContainer/TimerLabel")
 
 [node name="MarginContainer" type="MarginContainer" parent="." unique_id=425486178]
 layout_mode = 1
@@ -72,7 +72,14 @@ size_flags_horizontal = 10
 text = "Deaths: 0"
 label_settings = SubResource("LabelSettings_rfqbw")
 
-[node name="TimerLabel" type="Label" parent="MarginContainer" unique_id=52780048]
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer" unique_id=1298013431]
+layout_mode = 2
+size_flags_horizontal = 4
+
+[node name="StopwatchWatch" type="TextureRect" parent="MarginContainer/HBoxContainer" unique_id=8436367]
+layout_mode = 2
+
+[node name="TimerLabel" type="Label" parent="MarginContainer/HBoxContainer" unique_id=52780048]
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 1
