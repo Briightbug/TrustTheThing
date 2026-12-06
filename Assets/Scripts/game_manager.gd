@@ -60,7 +60,12 @@ func end_game():
 	result_screen = get_tree().get_first_node_in_group("result_screen")
 	var end_level_path = level_path + "level_" + str(end_level) + ".tscn"
 	if end_level_path == full_path:
+<<<<<<< HEAD
 		pass
+=======
+		area_stopped.emit()
+		
+>>>>>>> 7ad67f002c6f6a8fa5d9a42489188925ee97d169
 
 func add_keys():
 	keys += 1
